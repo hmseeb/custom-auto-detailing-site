@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Custom Auto Detailing — professional car detailing services including full detail packages, interior cleaning, exterior wash & wax, paint correction, and ceramic coating." />
+  <meta name="keywords" content="auto detailing, car detailing, interior cleaning, exterior wash, paint correction, ceramic coating, car wash" />
+  <meta property="og:title" content="Custom Auto Detailing" />
+  <meta property="og:description" content="Professional auto detailing services that restore and protect your vehicle's beauty." />
+  <meta property="og:type" content="website" />
+  <title>Custom Auto Detailing | Professional Car Care</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#home" class="navbar__logo" aria-label="Custom Auto Detailing home">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="18" cy="18" r="18" fill="#E8272A"/>
+          <path d="M7 21.5l3.5-7h15l3.5 7" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          <path d="M5 21.5h26v3a1 1 0 01-1 1H6a1 1 0 01-1-1v-3z" fill="#fff"/>
+          <circle cx="10.5" cy="25" r="2" fill="#E8272A"/>
+          <circle cx="25.5" cy="25" r="2" fill="#E8272A"/>
+        </svg>
+        <span>Custom Auto <strong>Detailing</strong></span>
+      </a>
+      <nav class="navbar__nav" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#gallery">Our Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a href="tel:+15551234567" class="btn btn--primary navbar__cta">Call Now</a>
+      <button class="navbar__toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <a href="#services">Services</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#gallery">Our Work</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:+15551234567" class="btn btn--primary">Call Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home" aria-label="Hero">
+      <div class="hero__bg">
+        <img
+          src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=1920&q=80&auto=format&fit=crop"
+          alt="Professional auto detailer applying polish to a black luxury vehicle"
+          class="hero__img"
+          loading="eager"
+        />
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="container hero__content">
+        <span class="hero__badge">Professional Car Care</span>
+        <h1 class="hero__title">Restore Your Car's<br /><span class="text-red">Showroom Shine</span></h1>
+        <p class="hero__sub">Premium auto detailing services that protect your investment and make every drive feel brand new. Serving our community with precision craftsmanship.</p>
+        <div class="hero__actions">
+          <a href="#contact" class="btn btn--primary btn--lg">Get a Free Quote</a>
+          <a href="tel:+15551234567" class="btn btn--outline-white btn--lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .94h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.74a16 16 0 006.29 6.29l1.16-1.16a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            (555) 123-4567
+          </a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <strong>500+</strong>
+            <span>Happy Clients</span>
+          </div>
+          <div class="hero__stat-divider" aria-hidden="true"></div>
+          <div class="hero__stat">
+            <strong>10+</strong>
+            <span>Years Experience</span>
+          </div>
+          <div class="hero__stat-divider" aria-hidden="true"></div>
+          <div class="hero__stat">
+            <strong>100%</strong>
+            <span>Satisfaction</span>
+          </div>
+        </div>
+      </div>
+      <a href="#services" class="hero__scroll" aria-label="Scroll to services">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">What We Offer</span>
+          <h2 class="section-title">Our Detailing Services</h2>
+          <p class="section-sub">From a quick refresh to a full concours-level restoration, we have the right package for your vehicle and budget.</p>
+        </div>
+
+        <div class="services__grid">
+
+          <article class="service-card service-card--featured">
+            <div class="service-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80&auto=format&fit=crop"
+                alt="Complete full detail service on a gleaming red sports car"
+                class="service-card__img"
+                loading="lazy"
+              />
+              <span class="service-card__badge">Most Popular</span>
+            </div>
+            <div class="service-card__body">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <h3>Full Detail Package</h3>
+              <p>Our flagship service — a thorough inside-and-out detailing that covers hand wash, clay bar treatment, machine polish, interior deep clean, and UV-protectant dressing.</p>
+              <ul class="service-card__features">
+                <li>Hand wash &amp; clay bar</li>
+                <li>Machine polish &amp; wax</li>
+                <li>Interior deep clean</li>
+                <li>Tire &amp; wheel treatment</li>
+              </ul>
+              <a href="#contact" class="btn btn--primary">Book Now</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=800&q=80&auto=format&fit=crop"
+                alt="Auto detailer vacuuming and cleaning a car interior with leather seats"
+                class="service-card__img"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-card__body">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 12h6M9 15h4"/></svg>
+              </div>
+              <h3>Interior Deep Clean</h3>
+              <p>A meticulous interior service targeting every surface — seats, carpets, dashboard, door panels, and headliner — leaving your cabin fresh, sanitized, and spotless.</p>
+              <ul class="service-card__features">
+                <li>Full vacuum &amp; shampoo</li>
+                <li>Leather/vinyl conditioning</li>
+                <li>Steam sanitizing</li>
+                <li>Odor elimination</li>
+              </ul>
+              <a href="#contact" class="btn btn--outline">Book Now</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?w=800&q=80&auto=format&fit=crop"
+                alt="Car exterior being hand-washed and waxed to a brilliant shine"
+                class="service-card__img"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-card__body">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+              </div>
+              <h3>Exterior Wash &amp; Wax</h3>
+              <p>A professional two-bucket hand wash followed by a high-gloss carnauba wax application. Perfect for maintaining your vehicle's shine between full details.</p>
+              <ul class="service-card__features">
+                <li>Two-bucket hand wash</li>
+                <li>Carnauba wax coat</li>
+                <li>Wheel &amp; tire shine</li>
+                <li>Window cleaning</li>
+              </ul>
+              <a href="#contact" class="btn btn--outline">Book Now</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1607853202273-797f1c22a38e?w=800&q=80&auto=format&fit=crop"
+                alt="Paint correction being performed with a dual-action polisher on a dark vehicle"
+                class="service-card__img"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-card__body">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              </div>
+              <h3>Paint Correction</h3>
+              <p>Multi-stage machine polishing to remove swirl marks, scratches, water spots, and oxidation — restoring your paint's clarity and depth to a flawless finish.</p>
+              <ul class="service-card__features">
+                <li>Swirl &amp; scratch removal</li>
+                <li>Multi-stage polishing</li>
+                <li>Paint depth measurement</li>
+                <li>Final glaze &amp; seal</li>
+              </ul>
+              <a href="#contact" class="btn btn--outline">Book Now</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1614026480209-cd9934144671?w=800&q=80&auto=format&fit=crop"
+                alt="Ceramic coating being applied to a luxury vehicle's hood for long-lasting protection"
+                class="service-card__img"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-card__body">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4.5 16.5l-1 4.5 4.5-1L19 9.5a2.12 2.12 0 000-3L17 4.5a2.12 2.12 0 00-3 0L4.5 16.5z"/><path d="M14.5 5l3 3"/></svg>
+              </div>
+              <h3>Ceramic Coating</h3>
+              <p>Professional-grade nano-ceramic coating that bonds to your paint, providing years of hydrophobic protection, UV resistance, and an ultra-glossy finish.</p>
+              <ul class="service-card__features">
+                <li>2–5 year protection</li>
+                <li>Hydrophobic barrier</li>
+                <li>UV &amp; chemical resistance</li>
+                <li>Certificate of application</li>
+              </ul>
+              <a href="#contact" class="btn btn--outline">Book Now</a>
+            </div>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1563770660941-20978e870e26?w=800&q=80&auto=format&fit=crop"
+                alt="Headlight restoration process restoring cloudy headlights to crystal clarity"
+                class="service-card__img"
+                loading="lazy"
+              />
+            </div>
+            <div class="service-card__body">
+              <div class="service-card__icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+              </div>
+              <h3>Headlight Restoration</h3>
+              <p>We sand, polish, and seal yellowed or hazy headlight lenses to restore clarity and light output — improving both aesthetics and nighttime visibility.</p>
+              <ul class="service-card__features">
+                <li>Multi-grit wet sanding</li>
+                <li>Machine buff &amp; polish</li>
+                <li>UV-protective sealant</li>
+                <li>Immediate results</li>
+              </ul>
+              <a href="#contact" class="btn btn--outline">Book Now</a>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="services__cta">
+          <p>Not sure which service is right for you?</p>
+          <a href="#contact" class="btn btn--primary btn--lg">Get a Personalized Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHY US ===== -->
+    <section class="section why-us" id="why-us">
+      <div class="container why-us__inner">
+        <div class="why-us__media">
+          <img
+            src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=900&q=80&auto=format&fit=crop"
+            alt="Expert detailer carefully polishing the body panel of a white vehicle in a professional shop"
+            class="why-us__img"
+            loading="lazy"
+          />
+          <div class="why-us__badge-float" aria-hidden="true">
+            <strong>10+</strong>
+            <span>Years of Excellence</span>
+          </div>
+        </div>
+        <div class="why-us__content">
+          <span class="section-badge">Why Choose Us</span>
+          <h2 class="section-title">Craftsmanship You Can See &amp; Feel</h2>
+          <p>At Custom Auto Detailing, we treat every vehicle as if it were our own. Our certified detailers use only premium products and proven techniques to deliver results that exceed expectations.</p>
+
+          <div class="why-us__features">
+            <div class="why-feature">
+              <div class="why-feature__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h4>Premium Products Only</h4>
+                <p>We use professional-grade, pH-balanced detailing products safe for all paint types, clear coats, and interior surfaces.</p>
+              </div>
+            </div>
+            <div class="why-feature">
+              <div class="why-feature__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
+              </div>
+              <div>
+                <h4>Satisfaction Guaranteed</h4>
+                <p>We stand behind every job. If you're not completely satisfied, we'll make it right — no questions asked.</p>
+              </div>
+            </div>
+            <div class="why-feature">
+              <div class="why-feature__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              </div>
+              <div>
+                <h4>Flexible Scheduling</h4>
+                <p>We work around your schedule with appointments available six days a week, including early morning and weekend slots.</p>
+              </div>
+            </div>
+            <div class="why-feature">
+              <div class="why-feature__icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+              </div>
+              <div>
+                <h4>Experienced Team</h4>
+                <p>Our detail technicians are trained, certified, and passionate about cars — bringing expertise and care to every appointment.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Our Work</span>
+          <h2 class="section-title">Results That Speak for Themselves</h2>
+          <p class="section-sub">Every vehicle that leaves our shop is a showcase of our commitment to quality.</p>
+        </div>
+        <div class="gallery__grid">
+          <figure class="gallery__item gallery__item--wide">
+            <img src="https://images.unsplash.com/photo-1590362891991-f776e747a588?w=1200&q=80&auto=format&fit=crop" alt="Freshly detailed black SUV with mirror-like paint finish reflecting the sky" loading="lazy" />
+          </figure>
+          <figure class="gallery__item">
+            <img src="https://images.unsplash.com/photo-1568844293986-ca57c1b74a73?w=800&q=80&auto=format&fit=crop" alt="Close-up of a perfectly polished car door panel with flawless reflection" loading="lazy" />
+          </figure>
+          <figure class="gallery__item">
+            <img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?w=800&q=80&auto=format&fit=crop" alt="Spotless car interior with clean leather seats and polished dashboard after deep cleaning" loading="lazy" />
+          </figure>
+          <figure class="gallery__item">
+            <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800&q=80&auto=format&fit=crop" alt="Detailed sports car showing brilliant gloss after ceramic coating application" loading="lazy" />
+          </figure>
+          <figure class="gallery__item">
+            <img src="https://images.unsplash.com/photo-1603386329225-868f9b1ee6c9?w=800&q=80&auto=format&fit=crop" alt="Water beading off a freshly waxed car hood demonstrating hydrophobic protection" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge">Customer Reviews</span>
+          <h2 class="section-title">What Our Clients Say</h2>
+        </div>
+        <div class="testimonials__grid">
+          <blockquote class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"Absolutely incredible job on my truck. The paint correction made it look better than when it was new. These guys are true professionals — won't take my car anywhere else."</p>
+            <footer>
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&q=80&auto=format&fit=crop&crop=face" alt="Portrait of customer James M." loading="lazy" />
+              <div>
+                <strong>James M.</strong>
+                <span>Ford F-150 Owner</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"The ceramic coating service was worth every penny. Four months later and water still beads right off. The team was professional, thorough, and genuinely passionate about their work."</p>
+            <footer>
+              <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=80&h=80&q=80&auto=format&fit=crop&crop=face" alt="Portrait of customer Sarah K." loading="lazy" />
+              <div>
+                <strong>Sarah K.</strong>
+                <span>Tesla Model 3 Owner</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="testimonial-card">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p>"I had dog hair and old coffee stains that I thought were permanent. After the interior deep clean, I couldn't believe it was the same car. Highly recommend the full detail package!"</p>
+            <footer>
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&q=80&auto=format&fit=crop&crop=face" alt="Portrait of customer Marcus T." loading="lazy" />
+              <div>
+                <strong>Marcus T.</strong>
+                <span>Honda CR-V Owner</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner">
+        <div class="contact__info">
+          <span class="section-badge">Get in Touch</span>
+          <h2 class="section-title">Ready for a Showroom Finish?</h2>
+          <p>Reach out today for a free quote or to book your appointment. We'd love to make your vehicle shine.</p>
+
+          <div class="contact__details">
+            <a href="tel:+15551234567" class="contact__item">
+              <div class="contact__item-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .94h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.74a16 16 0 006.29 6.29l1.16-1.16a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div>
+                <strong>Phone</strong>
+                <span>(555) 123-4567</span>
+              </div>
+            </a>
+            <a href="mailto:info@customautodetailing.com" class="contact__item">
+              <div class="contact__item-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <strong>Email</strong>
+                <span>info@customautodetailing.com</span>
+              </div>
+            </a>
+            <div class="contact__item">
+              <div class="contact__item-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <strong>Location</strong>
+                <span>123 Main Street<br />Your City, ST 00000</span>
+              </div>
+            </div>
+            <div class="contact__item">
+              <div class="contact__item-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+              </div>
+              <div>
+                <strong>Hours</strong>
+                <span>Mon – Sat: 8:00 AM – 6:00 PM<br />Sun: Closed</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__actions">
+            <a href="tel:+15551234567" class="btn btn--primary btn--lg">Call Now</a>
+            <a href="mailto:info@customautodetailing.com" class="btn btn--outline btn--lg">Email Us</a>
+          </div>
+        </div>
+
+        <form class="contact__form" id="quote-form" novalidate aria-label="Request a quote form">
+          <h3>Request a Free Quote</h3>
+          <div class="form-group">
+            <label for="name">Your Name <span aria-hidden="true">*</span></label>
+            <input type="text" id="name" name="name" placeholder="John Doe" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number <span aria-hidden="true">*</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" required autocomplete="tel" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="vehicle">Vehicle (Year, Make, Model)</label>
+            <input type="text" id="vehicle" name="vehicle" placeholder="2022 Toyota Camry" />
+          </div>
+          <div class="form-group">
+            <label for="service">Service Interested In</label>
+            <select id="service" name="service">
+              <option value="">— Select a service —</option>
+              <option value="full-detail">Full Detail Package</option>
+              <option value="interior">Interior Deep Clean</option>
+              <option value="exterior">Exterior Wash &amp; Wax</option>
+              <option value="paint-correction">Paint Correction</option>
+              <option value="ceramic">Ceramic Coating</option>
+              <option value="headlights">Headlight Restoration</option>
+              <option value="other">Other / Not Sure</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Additional Notes</label>
+            <textarea id="message" name="message" rows="3" placeholder="Tell us anything else about your vehicle or what you're looking for…"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Send My Quote Request</button>
+          <p class="form-note">We'll get back to you within 24 hours. No spam, ever.</p>
+          <div class="form-success" id="form-success" aria-live="polite" hidden>
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
+            <p>Thank you! We'll be in touch soon.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#home" class="navbar__logo footer__logo" aria-label="Custom Auto Detailing home">
+          <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="18" cy="18" r="18" fill="#E8272A"/>
+            <path d="M7 21.5l3.5-7h15l3.5 7" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+            <path d="M5 21.5h26v3a1 1 0 01-1 1H6a1 1 0 01-1-1v-3z" fill="#fff"/>
+            <circle cx="10.5" cy="25" r="2" fill="#E8272A"/>
+            <circle cx="25.5" cy="25" r="2" fill="#E8272A"/>
+          </svg>
+          <span>Custom Auto <strong>Detailing</strong></span>
+        </a>
+        <p>Professional car care that restores beauty and protects your investment.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Services</h4>
+        <nav aria-label="Footer services navigation">
+          <a href="#services">Full Detail Package</a>
+          <a href="#services">Interior Deep Clean</a>
+          <a href="#services">Exterior Wash &amp; Wax</a>
+          <a href="#services">Paint Correction</a>
+          <a href="#services">Ceramic Coating</a>
+          <a href="#services">Headlight Restoration</a>
+        </nav>
+      </div>
+      <div class="footer__links">
+        <h4>Company</h4>
+        <nav aria-label="Footer company navigation">
+          <a href="#why-us">Why Choose Us</a>
+          <a href="#gallery">Our Work</a>
+          <a href="#contact">Contact Us</a>
+          <a href="tel:+15551234567">Call (555) 123-4567</a>
+        </nav>
+      </div>
+      <div class="footer__contact">
+        <h4>Contact</h4>
+        <address>
+          <p>123 Main Street<br />Your City, ST 00000</p>
+          <a href="tel:+15551234567">(555) 123-4567</a>
+          <a href="mailto:info@customautodetailing.com">info@customautodetailing.com</a>
+          <p class="footer__hours">Mon – Sat: 8 AM – 6 PM</p>
+        </address>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Custom Auto Detailing. All rights reserved.</p>
+        <p>Crafted with care for car enthusiasts.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
